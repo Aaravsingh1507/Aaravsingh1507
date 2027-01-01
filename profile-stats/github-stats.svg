@@ -40,7 +40,7 @@
       <!-- Star icon (outline) -->
       <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" fill="none" stroke="#1f6feb" stroke-width="1.4" />
       <text x="26" y="13" font-size="13" font-weight="500" fill="#c9d1d9">Total Stars Earned:</text>
-      <text x="340" y="13" text-anchor="end" font-size="14" font-weight="700" fill="#f0f6fc">10</text>
+      <text x="340" y="13" text-anchor="end" font-size="14" font-weight="700" fill="#f0f6fc">11</text>
     </g>
 
     <!-- Row 2: Commits -->
@@ -48,7 +48,7 @@
       <!-- History / Clock icon -->
       <path d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.99l2.03 1.172a.75.75 0 11-.75 1.3l-2.404-1.388A.75.75 0 017 8.172V4.75A.75.75 0 017.75 4z" fill="#1f6feb" />
       <text x="26" y="13" font-size="13" font-weight="500" fill="#c9d1d9">Total Commits (last year):</text>
-      <text x="340" y="13" text-anchor="end" font-size="14" font-weight="700" fill="#f0f6fc">188</text>
+      <text x="340" y="13" text-anchor="end" font-size="14" font-weight="700" fill="#f0f6fc">189</text>
     </g>
 
     <!-- Row 3: PRs -->
@@ -91,7 +91,7 @@
     </g>
 
     <!-- Big Number -->
-    <text x="520" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">195</text>
+    <text x="520" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">196</text>
     <!-- Label -->
     <text x="520" y="280" text-anchor="middle" font-size="13" font-weight="500" fill="#c9d1d9">Total Contributions</text>
     <!-- Range -->
@@ -113,12 +113,12 @@
     </g>
 
     <!-- Number in Ring -->
-    <text x="720" y="188" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">2</text>
+    <text x="720" y="188" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">3</text>
     
     <!-- Label -->
     <text x="720" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#388bfd">Current Streak</text>
     <!-- Range -->
-    <text x="720" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Dec 30, 2026 - Dec 31, 2026</text>
+    <text x="720" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Dec 30, 2026 - Jan 1</text>
   </g>
 
   <!-- ================= CARD 4: Longest Streak ================= -->
@@ -150,12 +150,12 @@
 
     <!-- Full-width Multi-Color Progress Bar -->
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="48.0" y="385" width="384.8" height="11" fill="#3572A5" />
-      <rect x="432.8" y="385" width="331.5" height="11" fill="#3178c6" />
-      <rect x="764.3" y="385" width="118.0" height="11" fill="#f1e05a" />
-      <rect x="882.3" y="385" width="86.1" height="11" fill="#663399" />
-      <rect x="968.4" y="385" width="6.9" height="11" fill="#e34c26" />
-      <rect x="975.3" y="385" width="0.6" height="11" fill="#C1F12E" />
+      <rect x="48.0" y="385" width="470.5" height="11" fill="#3572A5" />
+      <rect x="518.5" y="385" width="281.2" height="11" fill="#3178c6" />
+      <rect x="799.7" y="385" width="102.9" height="11" fill="#f1e05a" />
+      <rect x="902.6" y="385" width="66.6" height="11" fill="#663399" />
+      <rect x="969.3" y="385" width="6.1" height="11" fill="#e34c26" />
+      <rect x="975.4" y="385" width="0.5" height="11" fill="#C1F12E" />
     </g>
 
     <!-- Center vertical separator line -->
@@ -165,32 +165,32 @@
     <g>
       <circle cx="136" cy="421" r="5" fill="#3572A5" />
       <text x="156" y="426" font-size="13" font-weight="500" fill="#c9d1d9">Python</text>
-      <text x="420" y="426" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">41.46%</text>
+      <text x="420" y="426" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">50.70%</text>
     </g>
     <g>
       <circle cx="136" cy="447" r="5" fill="#3178c6" />
       <text x="156" y="452" font-size="13" font-weight="500" fill="#c9d1d9">TypeScript</text>
-      <text x="420" y="452" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">35.72%</text>
+      <text x="420" y="452" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">30.30%</text>
     </g>
     <g>
       <circle cx="136" cy="473" r="5" fill="#f1e05a" />
       <text x="156" y="478" font-size="13" font-weight="500" fill="#c9d1d9">JavaScript</text>
-      <text x="420" y="478" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">12.72%</text>
+      <text x="420" y="478" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">11.09%</text>
     </g>
     <g>
       <circle cx="602" cy="421" r="5" fill="#663399" />
       <text x="622" y="426" font-size="13" font-weight="500" fill="#c9d1d9">CSS</text>
-      <text x="890" y="426" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">9.27%</text>
+      <text x="890" y="426" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">7.18%</text>
     </g>
     <g>
       <circle cx="602" cy="447" r="5" fill="#e34c26" />
       <text x="622" y="452" font-size="13" font-weight="500" fill="#c9d1d9">HTML</text>
-      <text x="890" y="452" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">0.74%</text>
+      <text x="890" y="452" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">0.66%</text>
     </g>
     <g>
       <circle cx="602" cy="473" r="5" fill="#C1F12E" />
       <text x="622" y="478" font-size="13" font-weight="500" fill="#c9d1d9">Batchfile</text>
-      <text x="890" y="478" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">0.06%</text>
+      <text x="890" y="478" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">0.05%</text>
     </g>
   </g>
 </svg>
