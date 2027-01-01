@@ -91,7 +91,7 @@
     </g>
 
     <!-- Big Number -->
-    <text x="520" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">189</text>
+    <text x="520" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">195</text>
     <!-- Label -->
     <text x="520" y="280" text-anchor="middle" font-size="13" font-weight="500" fill="#c9d1d9">Total Contributions</text>
     <!-- Range -->
@@ -118,7 +118,7 @@
     <!-- Label -->
     <text x="720" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#388bfd">Current Streak</text>
     <!-- Range -->
-    <text x="720" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Dec 30 - Dec 31</text>
+    <text x="720" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Dec 30, 2026 - Dec 31, 2026</text>
   </g>
 
   <!-- ================= CARD 4: Longest Streak ================= -->
@@ -140,7 +140,7 @@
     <!-- Label -->
     <text x="912" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#f0f6fc">Longest Streak</text>
     <!-- Range -->
-    <text x="912" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Oct 3 - Oct 7</text>
+    <text x="912" y="280" text-anchor="middle" font-size="12" font-weight="500" fill="#3fb950">Oct 3, 2026 - Oct 7, 2026</text>
   </g>
 
   <!-- ================= CARD 5: Most Used Languages ================= -->
